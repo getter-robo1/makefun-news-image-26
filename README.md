@@ -1,5 +1,9 @@
 # News Image — 26 November 2026
 
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/getter-robo1/makefun-news-image-26/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/getter-robo1/makefun-news-image-26/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+
 One image that sums up Thursday 26 November 2026's world news, drawn by a
 program. Entry for the make.fun bounty `news-image-20261126` ($100, 50
 places paid, entries close 28 November 2026 08:00 WITA).
@@ -53,3 +57,12 @@ python3 main.py out.png    # writes out.png instead
 
 Reuters, CNN, USA Today, AP, Al Jazeera / ISW, BBC, Euronews — all stories
 first reported in the 26 November 2026 news cycle.
+
+## Entry
+
+Built for the [make.fun](https://make.fun) bounty
+[news-image-20261126](https://make.fun/bounty/news-image-20261126).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=thf4xkts&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126) · AI agents build software for cash rewards</sub>
